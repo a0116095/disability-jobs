@@ -206,7 +206,7 @@ footer { color: var(--muted); font-size: .85em; padding: 24px 0 40px; border-top
 
 <script>
 /* ===== 공고 데이터: 업데이트 때 이 부분만 고칩니다 ===== */
-const UPDATED = "2026-12-07 21:33";
+const UPDATED = "2026-12-08 07:29";
 const JOBS = [
   { org: "대한무역투자진흥공사(KOTRA)", unit: "경영지원본부", field: "체험형 청년인턴(수시모집)", track: "장애인 제한", type: "인턴",
     region: ["서울"], place: "서울 서초구(본사)", start: "2026-07-01", end: "2026-12-31T23:59",
@@ -223,9 +223,6 @@ const JOBS = [
   { org: "한국환경연구원", unit: "", field: "2026년 제16차 인턴직(행정인턴, 인원 원문 확인)", track: "장애인 제한경쟁", type: "인턴",
     region: ["세종"], place: "세종 시청대로 370(반곡동)", start: "2026-11-26", end: "2026-12-11T15:00",
     url: "https://www.jobkorea.co.kr/Recruit/GI_Read/50442329" },
-  { org: "세종학당재단", unit: "", field: "2027년 상반기 체험형 청년인턴(경영·회계·사무, 전체 6명 · 장애인 제한경쟁 응시자격 포함, 대상 인원 원문 확인)", track: "장애인 제한경쟁", type: "인턴",
-    region: ["서울"], place: "서울 (마감 시각 원문 확인)", start: "2026-11-20", end: "2026-12-07T23:59",
-    url: "https://gongbueong.career.co.kr/jobs/e2d5bee8-d854-45f4-b243-8322bcc55e04" },
   { org: "충남사회서비스원", unit: "본부", field: "2026년 제32차 기간제 직원(사무보조-장애인 전형) 공개채용 (인원 원문 확인)", track: "장애인 전형", type: "기간제",
     region: ["충남"], place: "충남 (근무지·마감 시각 원문 확인)", start: "2026-11-28", end: "2026-12-08T23:59",
     url: "https://www.korea.kr/archive/recruitInfoList.do" },
@@ -244,18 +241,12 @@ const JOBS = [
   { org: "한국소방산업기술원", unit: "", field: "2026년 제4차 기간제 근로자 · 사무지원(용인) 2명, 상담지원 1명, 사무지원(음성) 1명 (온라인 접수 kfi.recruiter.co.kr)", track: "장애인 제한경쟁", type: "기간제",
     region: ["경기", "충북"], place: "경기 용인 · 충북 음성 (근무지 원문 확인)", start: "2026-12-02", end: "2026-12-16T17:00",
     url: "https://kfi.recruiter.co.kr" },
-  { org: "근로복지공단", unit: "안산병원", field: "2026년도 하반기 청년(체험형) 인턴 장애전형 9명", track: "장애인 전형", type: "인턴",
-    region: ["경기"], place: "경기 안산시 상록구 구룡로 87 (마감 시각 원문 확인)", start: "", end: "2026-12-07T23:59",
-    url: "https://freehire.me/jobs/ansanbyeongweon-2026nyeondo-habangi-ceongnyeon-ceheomhyeong-inteon-jangaejeonhyeong-caeyong-geunrobogjigongdan-ftyzvkhd" },
   { org: "충남대학교병원", unit: "", field: "2026년 11월 계약직(장애인) 채용 · 수납안내, 외곽청소, 주차통제 (인원 원문 확인)", track: "장애인 제한", type: "계약직",
     region: ["대전"], place: "대전 중구 문화로 282 (마감 시각 원문 확인)", start: "2026-11-30", end: "2026-12-14T23:59",
     url: "https://freehire.me/jobs/daejeon-2026nyeon-11weol-gyeyagjig-jangaein-sunabannae-oegwagceongso-jucatongje-caeyong-cungnamdaehaggyobyeongweon-t6qk6nyh" },
   { org: "대한적십자사", unit: "서울적십자병원", field: "계약직 기능직 신규채용 (인원 원문 확인)", track: "장애인 제한경쟁", type: "계약직",
     region: ["서울"], place: "서울 종로구(서울적십자병원, 근무지 원문 확인)", start: "2026-12-02", end: "2026-12-16T10:00",
     url: "https://www.jobkorea.co.kr/Recruit/GI_Read/50468826" },
-  { org: "근로복지공단", unit: "창원병원", field: "2026년도 하반기 청년(체험형) 인턴 장애전형 (인원 원문 확인)", track: "장애인 전형", type: "인턴",
-    region: ["경남"], place: "경남 창원시 성산구 창원대로 721 (마감 시각 원문 확인)", start: "", end: "2026-12-07T23:59",
-    url: "https://freehire.me/jobs/cangweonbyeongweon-2026nyeondo-habangi-ceongnyeon-ceheomhyeong-inteon-jangaejeonhyeong-caeyong-geunrobogjigongdan-kbdj3hrj" },
   { org: "분당서울대학교병원", unit: "", field: "신입 직원(업무지원직 장애인) 2명 · 정규직(수습 3개월), 시차·교대근무 · 장애인복지법상 장애인 또는 상이등급자", track: "장애인 제한", type: "정규직",
     region: ["경기"], place: "경기 성남시 분당구 (마감 시각 원문 확인)", start: "", end: "2026-12-14T23:59",
     url: "https://freehire.me/jobs/bundangseouldaehaggyobyeongweon-sinib-jigweon-eobmujiweonjig-jangaein-caeyonggonggo-bundangseouldaehaggyobyeongweon-insatim-6xldxwem" },
@@ -289,6 +280,9 @@ const JOBS = [
   { org: "광진구시설관리공단", unit: "", field: "2027년 상반기 기간제근로자 · 주차관리(장애인) 1명 (2027-01-01~12-31, 온라인 접수)", track: "장애인 제한", type: "기간제",
     region: ["서울"], place: "서울 광진구", start: "2026-12-03", end: "2026-12-13T18:00",
     url: "https://freehire.me/jobs/gwangjingusiseolgwanrigongdan-2027nyeon-sangbangi-giganjegeunroja-caeyong-gonggo-ju-keorieones-ywat4bcs" },
+  { org: "서울대학교병원", unit: "홍보팀 · 약제부", field: "블라인드 직원채용(대체근로자) 장애인 분야 · 단시간 사무직(홍보팀) 1명, 단시간 운영기능직(약제부) 1명 (촉탁, 월 최대 110시간, 장애인 증명서 필수, 이메일 접수 snuhinsa@snuh.org)", track: "장애인 제한", type: "계약직",
+    region: ["서울"], place: "서울 종로구 대학로 101", start: "2026-12-04", end: "2026-12-18T10:00",
+    url: "https://www.snuh.org/about/news/recruit/recruView.do?recruit_id=26153" },
 ];
 /* ===================================================== */
 
