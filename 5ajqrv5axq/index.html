@@ -206,7 +206,7 @@ footer { color: var(--muted); font-size: .85em; padding: 24px 0 40px; border-top
 
 <script>
 /* ===== 공고 데이터: 업데이트 때 이 부분만 고칩니다 ===== */
-const UPDATED = "2026-12-08 21:38";
+const UPDATED = "2026-12-09 07:34";
 const JOBS = [
   { org: "대한무역투자진흥공사(KOTRA)", unit: "경영지원본부", field: "체험형 청년인턴(수시모집)", track: "장애인 제한", type: "인턴",
     region: ["서울"], place: "서울 서초구(본사)", start: "2026-07-01", end: "2026-12-31T23:59",
@@ -223,9 +223,6 @@ const JOBS = [
   { org: "한국환경연구원", unit: "", field: "2026년 제16차 인턴직(행정인턴, 인원 원문 확인)", track: "장애인 제한경쟁", type: "인턴",
     region: ["세종"], place: "세종 시청대로 370(반곡동)", start: "2026-11-26", end: "2026-12-11T15:00",
     url: "https://www.jobkorea.co.kr/Recruit/GI_Read/50442329" },
-  { org: "충남사회서비스원", unit: "본부", field: "2026년 제32차 기간제 직원(사무보조-장애인 전형) 공개채용 (인원 원문 확인)", track: "장애인 전형", type: "기간제",
-    region: ["충남"], place: "충남 (근무지·마감 시각 원문 확인)", start: "2026-11-28", end: "2026-12-08T23:59",
-    url: "https://www.korea.kr/archive/recruitInfoList.do" },
   { org: "한국수자원공사(K-water)", unit: "부산권지사", field: "단기계약근로자 서무보조 2명 (재공고)", track: "장애인 제한", type: "계약직",
     region: ["부산"], place: "부산 (부산권지사)", start: "2026-11-30", end: "2026-12-14T18:00",
     url: "https://www.kwater.or.kr/recr/sub02/notiView.do?s_mid=123&seq=141220" },
@@ -245,7 +242,7 @@ const JOBS = [
     region: ["서울"], place: "서울 종로구(서울적십자병원, 근무지 원문 확인)", start: "2026-12-02", end: "2026-12-16T10:00",
     url: "https://www.jobkorea.co.kr/Recruit/GI_Read/50468826" },
   { org: "분당서울대학교병원", unit: "", field: "신입 직원(업무지원직 장애인) 2명 · 정규직(수습 3개월), 시차·교대근무 · 장애인복지법상 장애인 또는 상이등급자", track: "장애인 제한", type: "정규직",
-    region: ["경기"], place: "경기 성남시 분당구 (마감 시각 원문 확인)", start: "2026-12-04", end: "2026-12-14T23:59",
+    region: ["경기"], place: "경기 성남시 분당구", start: "2026-12-04", end: "2026-12-14T23:59",
     url: "https://job.incruit.com/entry/jobpost.asp?job=2612040000367" },
   { org: "한전KDN", unit: "광주전남본부", field: "장애인 일용직 2차 공고 · AMI 현장 보조 3명 (장애인 복지카드 소지자, 광주·전라권 거주)", track: "장애인 제한", type: "일용직",
     region: ["광주·전남", "전북"], place: "광주·전라권 (근무지·마감 시각 원문 확인)", start: "", end: "2026-12-18T23:59",
@@ -289,6 +286,15 @@ const JOBS = [
   { org: "한국농어촌공사", unit: "상주지사", field: "공무직(청소원) 1명 · 무기계약직, 취업지원대상자 또는 장애인만 지원 가능", track: "보훈·장애인 제한경쟁", type: "공무직",
     region: ["대구·경북"], place: "경북 상주시", start: "2026-12-08", end: "2026-12-22T12:00",
     url: "https://recruit.incruit.com/ekr" },
+  { org: "성동구도시관리공단", unit: "", field: "장애인 제한경쟁 한시적 근로자(시설안내) 공개채용 (인원 원문 확인)", track: "장애인 제한경쟁", type: "기간제",
+    region: ["서울"], place: "서울 성동구 (근무지·마감 시각 원문 확인)", start: "2026-12-08", end: "2026-12-18T23:59",
+    url: "https://freehire.me/jobs/seongdonggudosigwanrigongdan-jangaein-jehangyeongjaeng-hansijeog-siseolannae-gonggaecaeyong-gonggo-happysd-recruiter-co-kr-h4ar2yl6" },
+  { org: "(재)차세대융합기술연구원", unit: "시설운영팀 등", field: "직원 채용(2026-15호) 장애인 제한경쟁 분야 · 공무직 보안 1명, 공무직 미화 1명, 기간제 체험형 청년인턴(일반행정 업무지원) 1명 (온라인 접수 aict.plusrecruit.co.kr)", track: "장애인 제한경쟁", type: "공무직",
+    region: ["경기"], place: "경기 수원시 영통구 광교로 145 (일부 성남시)", start: "2026-11-26", end: "2026-12-16T14:00",
+    url: "https://job.career.co.kr/recruit/view/22213232" },
+  { org: "국립중앙의료원", unit: "", field: "계약직 단시간근로자(장애인 미술작가) 재공고 2명", track: "장애인 제한", type: "계약직",
+    region: ["서울"], place: "서울 중구 을지로 245 (마감 시각 원문 확인)", start: "2026-12-03", end: "2026-12-14T23:59",
+    url: "https://job.incruit.com/entry/jobpost.asp?job=2612040000031" },
 ];
 /* ===================================================== */
 
