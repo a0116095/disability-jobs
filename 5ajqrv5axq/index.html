@@ -206,17 +206,11 @@ footer { color: var(--muted); font-size: .85em; padding: 24px 0 40px; border-top
 
 <script>
 /* ===== 공고 데이터: 업데이트 때 이 부분만 고칩니다 ===== */
-const UPDATED = "2026-12-11 21:39";
+const UPDATED = "2026-12-12 07:38";
 const JOBS = [
   { org: "대한무역투자진흥공사(KOTRA)", unit: "경영지원본부", field: "체험형 청년인턴(수시모집)", track: "장애인 제한", type: "인턴",
     region: ["서울"], place: "서울 서초구(본사)", start: "2026-07-01", end: "2026-12-31T23:59",
     url: "https://kotra.applyin.co.kr" },
-  { org: "부산과학기술고등교육진흥원(BISTEP)", unit: "", field: "2026년 제2차 체험형 인턴(사무행정 보조) · 한국장애인고용공단 부산지역본부 대행, 이메일 접수", track: "장애인 제한", type: "인턴",
-    region: ["부산"], place: "부산 (마감 시각 원문 확인)", start: "2026-11-24", end: "2026-12-11T23:59",
-    url: "https://bistep.saramin.co.kr/service/bistep/3789/applicant/apply/recruit_default.asp" },
-  { org: "대한적십자사", unit: "경기도지사", field: "장애인 대상 한시적 사무직 3명 (신입, 2027-01-01 임용 예정) · 한국장애인고용공단 추천 전형", track: "장애인 제한", type: "계약직",
-    region: ["경기"], place: "경기 (근무지·마감 시각 원문 확인, 12.11.까지 도착분)", start: "2026-11-26", end: "2026-12-11T23:59",
-    url: "https://www.jobkorea.co.kr/company/1897393/recruit" },
   { org: "한국수자원공사(K-water)", unit: "부산권지사", field: "단기계약근로자 서무보조 2명 (재공고)", track: "장애인 제한", type: "계약직",
     region: ["부산"], place: "부산 (부산권지사)", start: "2026-11-30", end: "2026-12-14T18:00",
     url: "https://www.kwater.or.kr/recr/sub02/notiView.do?s_mid=123&seq=141220" },
@@ -253,9 +247,6 @@ const JOBS = [
   { org: "국립중앙의료원", unit: "진단검사의학과", field: "계약직 단시간근로자-장애인 채용 (인원 원문 확인)", track: "장애인 제한", type: "계약직",
     region: ["서울"], place: "서울 중구 을지로 245 (마감 시각 원문 확인)", start: "2026-12-02", end: "2026-12-15T23:59",
     url: "https://job.incruit.com/entry/jobpost.asp?job=2612020000027" },
-  { org: "부산광역시 남구시설관리공단", unit: "", field: "2026년 제8회 기간제근로자 체험형 청년인턴(B) · 장애인만 채용, 부서별 행정업무 지원 (6개월, 2027-01-01 임용 예정, 방문·이메일 접수, 인원 원문 확인)", track: "장애인 제한", type: "인턴",
-    region: ["부산"], place: "부산 남구 (마감 시각 원문 확인)", start: "2026-12-04", end: "2026-12-11T23:59",
-    url: "https://freehire.me/jobs/2026nyeon-je8hoe-namgusiseolgwanrigongdan-giganjegeunroja-ceheomhyeong-ceongnyeoninteon-b-caeyong-gonggo-jangaeinman-busangwangyeogsi-namgu-siseolgwanrigongdan-e7e6mgje" },
   { org: "노사발전재단", unit: "", field: "2027-01호 대체직원(행정직) 2명 · 사무·교육운영·사업기획 (커리어넷 대행 접수)", track: "장애인 제한경쟁", type: "계약직",
     region: ["서울"], place: "서울 중구 충정로 50 타워50빌딩", start: "2026-12-04", end: "2026-12-22T18:00",
     url: "https://www.jobkorea.co.kr/Recruit/GI_Read/50486538" },
@@ -298,6 +289,9 @@ const JOBS = [
   { org: "에너지경제연구원", unit: "운영지원팀", field: "공공기관 청년인턴(장애인 제한경쟁) 1명 · 사무보조(OA·문서작성)", track: "장애인 제한경쟁", type: "인턴",
     region: ["울산"], place: "울산 중구", start: "2026-12-10", end: "2026-12-28T10:00",
     url: "https://www.catch.co.kr/NCS/RecruitInfoDetails/586468" },
+  { org: "충북문화재단", unit: "충북문화예술인회관", field: "2026년 제6차 직원(기간제 근로자) 공개채용 · 시설관리(장애인채용) 1명, 사무보조(장애인채용) 1명 (각 1일 4시간)", track: "장애인 제한", type: "기간제",
+    region: ["충북"], place: "충북 청주시 청원구 향군로94번길 7 (마감 시각 원문 확인)", start: "", end: "2026-12-17T23:59",
+    url: "https://freehire.me/jobs/2026nyeon-cungbugmunhwajaedan-je6ca-jigweon-giganje-geunroja-gonggaecaeyong-gonggo-cungbugmunhwajaedan-qzd5pup6" },
 ];
 /* ===================================================== */
 
