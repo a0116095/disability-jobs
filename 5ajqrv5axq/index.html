@@ -206,14 +206,11 @@ footer { color: var(--muted); font-size: .85em; padding: 24px 0 40px; border-top
 
 <script>
 /* ===== 공고 데이터: 업데이트 때 이 부분만 고칩니다 ===== */
-const UPDATED = "2026-12-31 21:21";
+const UPDATED = "2027-01-01 07:27";
 const JOBS = [
-  { org: "대한무역투자진흥공사(KOTRA)", unit: "경영지원본부", field: "체험형 청년인턴(수시모집)", track: "장애인 제한", type: "인턴",
-    region: ["서울"], place: "서울 서초구(본사)", start: "2026-07-01", end: "2026-12-31T23:59",
-    url: "https://kotra.applyin.co.kr" },
-  { org: "대구경북과학기술원(DGIST)", unit: "", field: "2026년도 계약직원(장애인 행정인력) 상시 공개채용 · 사무원 16명", track: "장애인 제한", type: "계약직",
-    region: ["대구·경북"], place: "대구 달성군 현풍읍 테크노중앙대로 333 (마감 시각 원문 확인)", start: "2026-10-16", end: "2026-12-31T23:59",
-    url: "https://job.incruit.com/entry/jobpost.asp?job=2612010000362" },
+  { org: "대한무역투자진흥공사(KOTRA)", unit: "", field: "2027년 상반기 체험형 청년인턴(장애인 전형) 수시모집 · 장애인 인턴 지원자 Pool 등록 (만 15~34세, 고졸 이상, 인원 원문 확인)", track: "장애인 제한", type: "인턴",
+    region: ["전국"], place: "서울 본사 및 전국 지방지원단 (마감 시각 원문 확인)", start: "2027-01-01", end: "2027-06-30T23:59",
+    url: "https://kotra.applyin.co.kr/jobs/24065" },
   { org: "한국어촌어항공단", unit: "", field: "2026년 기간제계약직(사무지원(장애)) 제한경쟁 · 단시간 재택(주 20시간)·전일제 출근 총 3명 (12개월, 이메일 접수)", track: "장애인 제한경쟁", type: "기간제",
     region: ["서울"], place: "서울 (재택형 포함, 근무지 원문 확인)", start: "2026-12-18", end: "2027-01-04T13:00",
     url: "https://job.alio.go.kr/recruitview.do?idx=308182" },
@@ -238,15 +235,6 @@ const JOBS = [
   { org: "대한적십자사", unit: "부산혈액원", field: "헌혈의집 동래센터 비정규직 헌혈권장원 1명 (장애인 제한경쟁, 2027-02-01~2028-01-31, 한국장애인고용공단 부산지역본부 접수)", track: "장애인 제한경쟁", type: "기간제",
     region: ["부산"], place: "부산 동래구 헌혈의집 동래센터", start: "2026-12-23", end: "2027-01-08T18:00",
     url: "https://www.bloodinfo.net/knrcbs/na/ntt/selectNttInfo.do?mi=1088&nttSn=562223&bbsId=1044" },
-  { org: "한국수자원공사(K-water)", unit: "부안권지사", field: "사회형평적 인재 단기계약근로자(사무관리·서무보조) 1명 (장애인 제한채용, 온라인 접수 k-water.recruiter.co.kr)", track: "장애인 제한", type: "계약직",
-    region: ["전북"], place: "전북 부안군 (마감 시각 원문 확인)", start: "2026-12-24", end: "2026-12-31T23:59",
-    url: "https://job.alio.go.kr/recruitview.do?idx=308365" },
-  { org: "한국수자원공사(K-water)", unit: "용담댐지사", field: "사회형평적 인재 단기계약근로자(사무관리·서무보조) 1명 (장애인 제한채용, 온라인 접수 k-water.recruiter.co.kr)", track: "장애인 제한", type: "계약직",
-    region: ["전북"], place: "전북 진안군 (마감 시각 원문 확인)", start: "2026-12-24", end: "2026-12-31T23:59",
-    url: "https://job.alio.go.kr/recruitview.do?idx=308366" },
-  { org: "한국수자원공사(K-water)", unit: "정읍권지사", field: "사회형평적 인재 단기계약근로자(국유지 관리) 1명 (장애인 제한채용, 온라인 접수 k-water.recruiter.co.kr)", track: "장애인 제한", type: "계약직",
-    region: ["전북"], place: "전북 정읍시 (마감 시각 원문 확인)", start: "2026-12-24", end: "2026-12-31T23:59",
-    url: "https://job.alio.go.kr/recruitview.do?idx=308367" },
   { org: "한국주택금융공사(HF)", unit: "", field: "2027년도 상반기 체험형 인턴 · 장애인 특별전형 (부산 본·지사, 서울·경기 지사, 전체 185명 중 장애인 특별 약 10명, 분야별 인원 원문 확인)", track: "장애인 특별전형", type: "인턴",
     region: ["부산", "서울", "경기"], place: "부산 본·지사 · 서울·경기 지사 (1/8 17시 마감, 원문 확인)", start: "2026-12-24", end: "2027-01-08T17:00",
     url: "https://job.alio.go.kr/recruitview.do?idx=308352" },
